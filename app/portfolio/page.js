@@ -1,12 +1,9 @@
-import Navbar from "@/components/Navbar";
+// import { redirect } from "next/navigation";
 
 
-import { redirect } from "next/navigation";
-
-
-export default function PortfolioRedirect() {
-    redirect("https://astonishing-pavlova-b1de66.netlify.app/");
-}
+// export default function PortfolioRedirect() {
+//     redirect("https://astonishing-pavlova-b1de66.netlify.app/");
+// }
 return (
     <>
         <Navbar />
